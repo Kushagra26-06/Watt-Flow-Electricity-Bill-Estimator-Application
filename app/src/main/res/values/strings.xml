@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">WattFlow</string>
+    <string name="nav_calculator">Calculator</string>
+    <string name="nav_prediction">Predict</string>
+    <string name="nav_comparison">Compare</string>
+    <string name="nav_budget">Budget</string>
+
+    <string name="energy_charge_only">Estimated energy charge only</string>
+    <string name="bill_disclaimer">The actual bill may be higher because of fixed charges, taxes, and other applicable fees.</string>
+</resources>

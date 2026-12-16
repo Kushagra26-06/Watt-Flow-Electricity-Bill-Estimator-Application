@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="120dp"
+    android:viewportWidth="360"
+    android:viewportHeight="120">
+
+    <!-- Soft wind turbines -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M34,42 L34,98 M34,42 L24,30 M34,42 L45,32 M34,42 L34,56 M320,36 L320,96 M320,36 L310,24 M320,36 L331,26 M320,36 L320,50"
+        android:strokeColor="#A7F3D0"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.5" />
+
+    <!-- Back green hill -->
+    <path
+        android:fillColor="#A7F3D0"
+        android:fillAlpha="0.6"
+        android:pathData="M0,84 Q100,52 200,82 T360,72 L360,120 L0,120 Z" />
+
+    <!-- Front emerald hill -->
+    <path
+        android:fillColor="#34D399"
+        android:fillAlpha="0.5"
+        android:pathData="M0,96 Q130,72 250,96 T360,86 L360,120 L0,120 Z" />
+</vector>

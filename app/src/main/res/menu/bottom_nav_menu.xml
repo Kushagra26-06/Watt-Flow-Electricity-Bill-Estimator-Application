@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_calculator"
+        android:icon="@drawable/ic_calculate"
+        android:title="@string/nav_calculator" />
+    <item
+        android:id="@+id/nav_appliances"
+        android:icon="@drawable/ic_appliances"
+        android:title="Appliances" />
+    <item
+        android:id="@+id/nav_prediction"
+        android:icon="@drawable/ic_trending_up"
+        android:title="@string/nav_prediction" />
+    <item
+        android:id="@+id/nav_comparison"
+        android:icon="@drawable/ic_bar_chart"
+        android:title="@string/nav_comparison" />
+    <item
+        android:id="@+id/nav_budget"
+        android:icon="@drawable/ic_notifications_active"
+        android:title="@string/nav_budget" />
+</menu>

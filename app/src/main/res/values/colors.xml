@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="eco_primary">#0D7A5F</color>
+    <color name="eco_on_primary">#FFFFFF</color>
+    <color name="eco_primary_container">#C6F7E2</color>
+    <color name="eco_on_primary_container">#002116</color>
+
+    <color name="eco_secondary">#0F766E</color>
+    <color name="eco_secondary_container">#CCFBF1</color>
+    <color name="eco_on_secondary_container">#042F2E</color>
+
+    <color name="eco_background">#F4F8F6</color>
+    <color name="eco_surface">#FFFFFF</color>
+    <color name="eco_surface_variant">#E4EFEA</color>
+    <color name="eco_on_surface">#111C18</color>
+    <color name="eco_on_surface_variant">#4A5D55</color>
+    <color name="eco_outline">#C5D5CE</color>
+
+    <color name="status_safe_text">#15803D</color>
+    <color name="status_safe_bg">#DCFCE7</color>
+    <color name="status_warning_text">#B45309</color>
+    <color name="status_warning_bg">#FEF3C7</color>
+    <color name="status_exceeded_text">#B91C1C</color>
+    <color name="status_exceeded_bg">#FEE2E2</color>
+
+    <color name="tips_card_bg">#FFFBEB</color>
+    <color name="tips_card_stroke">#F59E0B</color>
+    <color name="tips_title_text">#78350F</color>
+    <color name="tips_body_text">#92400E</color>
+</resources>

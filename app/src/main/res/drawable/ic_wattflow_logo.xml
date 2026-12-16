@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- House roof and walls -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M20,56 L60,22 L100,56 M32,46 L32,90 L88,90 L88,68"
+        android:strokeColor="#10B981"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="5.5" />
+
+    <!-- Chimney -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M78,30 L78,20 L86,20 L86,37"
+        android:strokeColor="#10B981"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.5" />
+
+    <!-- Eco Leaf inside house -->
+    <path
+        android:fillColor="#84CC16"
+        android:pathData="M58,42 C44,44 38,58 44,72 C58,72 70,60 66,44 C64,42 61,42 58,42 Z" />
+
+    <!-- Leaf vein + curved cord to plug -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M50,64 C54,56 58,50 62,46 M50,64 C48,74 58,84 74,82 C86,80 94,72 96,62"
+        android:strokeColor="#BEF264"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.5" />
+
+    <!-- Power plug head -->
+    <path
+        android:fillColor="#BEF264"
+        android:pathData="M89,54 L103,54 L101,63 C100,66 92,66 91,63 Z" />
+
+    <!-- Plug prongs -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M93,48 L93,54 M99,48 L99,54"
+        android:strokeColor="#BEF264"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+</vector>

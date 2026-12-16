@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.EcoSphere" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/eco_primary</item>
+        <item name="colorOnPrimary">@color/eco_on_primary</item>
+        <item name="colorPrimaryContainer">@color/eco_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/eco_on_primary_container</item>
+        <item name="colorSecondary">@color/eco_secondary</item>
+        <item name="colorSecondaryContainer">@color/eco_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/eco_on_secondary_container</item>
+        <item name="android:colorBackground">@color/eco_background</item>
+        <item name="colorSurface">@color/eco_surface</item>
+        <item name="colorSurfaceVariant">@color/eco_surface_variant</item>
+        <item name="colorOnSurface">@color/eco_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/eco_on_surface_variant</item>
+        <item name="colorOutline">@color/eco_outline</item>
+    </style>
+
+    <style name="Theme.EcoSphere" parent="Base.Theme.EcoSphere" />
+</resources>
