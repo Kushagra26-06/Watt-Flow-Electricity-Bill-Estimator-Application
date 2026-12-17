@@ -147,7 +147,3 @@ On Windows PowerShell:
 WattFlow calculates **estimated energy charges** based on user-entered units (`kWh`) and tariff rates (`₹/unit`). Actual electricity utility bills may include additional slab variations, fixed/demand charges, fuel surcharges, and government taxes.
 
 ---
-
-<p align="center">
-  Built with ⚡ for smarter energy tracking and household savings.
-</p>
