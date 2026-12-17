@@ -1,4 +1,4 @@
-# ⚡ WattFlow — Smart Electricity Bill Estimator
+<h1 align="center">⚡ WattFlow — Smart Electricity Bill Estimator</h1>
 
 <p align="center">
   <strong>Track • Calculate • Predict • Save</strong><br/>
